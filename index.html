@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Fifa Champions — Campeonato FIFA 26</title>
+	<meta name="description" content="Fifa Champions — Campeonato online de FIFA 26. Inscreva seu time e concorra a R$5.000." />
+	<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+	<!-- Sidebar fixa (visível em desktop) -->
+	<aside class="sidebar glass">
+		<div class="brand">
+			<div class="logo">⚽</div>
+			<div class="brand-text">
+				<h2>Fifa<br/>Champions</h2>
+			</div>
+		</div>
+		<nav class="nav">
+			<a href="#hero">🏠 Início</a>
+			<a href="#about">ℹ️ Sobre</a>
+			<a href="#schedule">📅 Cronograma</a>
+			<a href="#register">✍️ Inscrição</a>
+		</nav>
+		<div class="sidebar-footer">
+			<small>Online • Prêmio R$5.000</small>
+		</div>
+	</aside>
+
+	<!-- Conteúdo principal -->
+	<main class="main">
+		<!-- HERO -->
+		<section id="hero" class="hero">
+			<div class="hero-overlay"></div>
+			<div class="hero-content glass hero-glass">
+				<h1 class="title" data-text="FIFA CHAMPIONS">FIFA CHAMPIONS</h1>
+				<p class="tagline">A competição online definitiva de FIFA 26 — Mostre seu talento, lute pelo título e pelo prêmio de R$5.000.</p>
+				<div class="hero-ctas">
+					<a href="#register" class="btn cta">Inscreva-se agora</a>
+					<a href="#schedule" class="btn ghost">Ver cronograma</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- SOBRE -->
+		<section id="about" class="section about">
+			<div class="container">
+				<div class="glass about-glass">
+					<h2>Sobre o Evento</h2>
+					<p>O <strong>Fifa Champions</strong> é um campeonato online de FIFA 26 com formato competitivo e premiado. Participe com sua equipe, dispute a fase de grupos, avance para as eliminatórias e conquiste o título.</p>
+					<ul class="highlights">
+						<li>Prêmio total: <strong>R$5.000</strong></li>
+						<li>Formato: <strong>Fase de grupos → Eliminatórias → Final</strong></li>
+						<li>Plataformas: <strong>PS5 • Xbox • PC</strong></li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<!-- CRONOGRAMA -->
+		<section id="schedule" class="section schedule">
+			<div class="container">
+				<h2 class="section-title">Cronograma</h2>
+				<div class="cards">
+					<article class="card glass">
+						<h3>Fase de Grupos</h3>
+						<p>Data estimada: 10 - 17 de Junho</p>
+						<p>Partidas em grupos com chaveamento por sorteio.</p>
+					</article>
+					<article class="card glass">
+						<h3>Eliminatórias</h3>
+						<p>Data estimada: 20 - 27 de Junho</p>
+						<p>Partidas de ida e volta em formato eliminatório.</p>
+					</article>
+					<article class="card glass">
+						<h3>Final</h3>
+						<p>Data estimada: 3 de Julho</p>
+						<p>Grande final com transmissão e premiação.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- INSCRIÇÃO -->
+		<section id="register" class="section register">
+			<div class="container">
+				<h2 class="section-title">Inscreva seu time</h2>
+				<div class="form-area">
+					<form class="glass form" action="#" novalidate>
+						<!-- Nome -->
+						<div class="input-group">
+							<input type="text" id="name" name="name" placeholder=" " required />
+							<label for="name">Nome completo</label>
+						</div>
+
+						<!-- Email -->
+						<div class="input-group">
+							<input type="email" id="email" name="email" placeholder=" " required />
+							<label for="email">Email</label>
+						</div>
+
+						<!-- Nome do time -->
+						<div class="input-group">
+							<input type="text" id="team" name="team" placeholder=" " required />
+							<label for="team">Nome do time</label>
+						</div>
+
+						<!-- Plataforma -->
+						<div class="input-group">
+							<select id="platform" name="platform" required>
+								<option value="">Selecione a plataforma</option>
+								<option>PS5</option>
+								<option>Xbox</option>
+								<option>PC</option>
+							</select>
+							<label for="platform">Plataforma</label>
+						</div>
+
+						<!-- Discord -->
+						<div class="input-group">
+							<input type="text" id="discord" name="discord" placeholder=" " />
+							<label for="discord">Discord (opcional)</label>
+						</div>
+
+						<!-- Idade -->
+						<div class="input-group small">
+							<input type="number" id="age" name="age" placeholder=" " min="13" />
+							<label for="age">Idade</label>
+						</div>
+
+						<!-- Termos -->
+						<div class="checkbox-group">
+							<input type="checkbox" id="terms" name="terms" required />
+							<label for="terms">Li e concordo com as regras do torneio</label>
+						</div>
+
+						<div class="form-actions">
+							<button type="submit" class="btn submit">Enviar inscrição</button>
+							<button type="reset" class="btn ghost">Limpar</button>
+						</div>
+					</form>
+
+					<aside class="form-cta glass">
+						<h3>Por que participar?</h3>
+						<p>Visibilidade, prêmios e partidas emocionantes. Suba no ranking e conquiste o título do <strong>Fifa Champions</strong>.</p>
+						<div class="prize">Prêmio: <strong>R$5.000</strong></div>
+					</aside>
+				</div>
+			</div>
+		</section>
+
+		<footer class="footer">
+			<div class="container footer-grid">
+				<div>© <strong>Fifa Champions</strong> — Todos os direitos reservados</div>
+				<div>Contato: <a href="mailto:contato@fifachampions.com">contato@fifachampions.com</a></div>
+			</div>
+		</footer>
+	</main>
+
+</body>
+</html>
+									
